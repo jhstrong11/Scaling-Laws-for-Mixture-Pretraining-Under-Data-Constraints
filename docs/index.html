@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>Mixture Planner</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -12,12 +13,12 @@
    PICTURE: the loss-vs-h curve as the instrument's big scale, with the pointer (your h) and the optimum marked.
    COLOUR and TYPE: aluminium ground, black ink, orange pointer; Geist + Geist Mono numerals.
    LAYOUT: readout above, scale (chart) in the middle, controls below; then supporting charts, activity, method. */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f7f7f8,#1c1d20);--ink:light-dark(#121212,#ececec);
 --ink2:light-dark(#5c5f66,#9a9ca3);--grid:light-dark(#dcdde0,#2b2d31);--axis:light-dark(#b9bbc0,#4a4c52);
 --ptr:light-dark(#ff4f00,#ff5a14);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#00987a,#00a888);
 --line:light-dark(#cfd1d5,#2e3035)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
