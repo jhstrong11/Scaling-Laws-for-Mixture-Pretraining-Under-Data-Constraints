@@ -1,6 +1,6 @@
 # Scaling Laws for Mixture Pretraining Under Data Constraints
 
-**A standalone guide to Sedova, Seto, Schluter & Ablin (2026).** [Paper (arXiv:2605.12715)](https://arxiv.org/abs/2605.12715) · [**Mixture Planner** (interactive)](https://jhstrong11.github.io/Scaling-Laws-for-Mixture-Pretraining-Under-Data-Constraints/) · DS 5690 Gen AI Models in Theory & Practice, Vanderbilt, Fall 2026
+**A standalone guide to Sedova, Seto, Schluter & Ablin (2026).** Presented by **Jackson Strong** and **Michael Fudge**. [Paper (arXiv:2605.12715)](https://arxiv.org/abs/2605.12715) · [**Mixture Planner** (interactive)](https://jhstrong11.github.io/Scaling-Laws-for-Mixture-Pretraining-Under-Data-Constraints/) · DS 5690 Gen AI Models in Theory & Practice, Vanderbilt, Fall 2026
 
 > **In one sentence:** when you pretrain on a small, valuable dataset mixed with abundant generic text, you can repeat the small dataset **15–20 times**, not the ~4 times earlier work suggested, and a repetition-aware scaling law tells you the best mixing ratio without running a sweep.
 
@@ -320,6 +320,7 @@ python -m pytest tests -q        # 11 checks against the paper's examples and cl
 | `src/make_figures.py`, `figures/` | README figures and the method diagram |
 | `tests/test_scaling_law.py` | Unit checks, including recovering known parameters by fitting synthetic runs |
 | `docs/index.html`, `docs/law.js` | The Mixture Planner (GitHub Pages) |
+| `presentation/Mixture_Scaling_Laws_Presentation.pptx` | Slides for the 15-minute talk, with a timed script in the speaker notes (a supplement; this README stands alone) |
 
 ---
 
